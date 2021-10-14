@@ -1,5 +1,6 @@
 will have pages that shows ssh configurations and commands
 
+## Port forwarding works if remote ip and port is accessible from bastion
 ssh -i {bastion-private-key-file} -L {localhostport}:{remoteip}:{remoteip-port} linux@{bastionip}
 
 ## port forwarding with jump host
