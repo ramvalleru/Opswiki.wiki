@@ -1,0 +1,1 @@
+will have pages that shows ssh configurations and commands
