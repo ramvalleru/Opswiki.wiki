@@ -1,1 +1,1 @@
-ss
+ssh -i {bastion-private-key-file} -L {localhostport}:{remoteip}:{remoteip-port} linux@{bastionip}
